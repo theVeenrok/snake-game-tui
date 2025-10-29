@@ -16,4 +16,8 @@ impl App {
             println!("Running the game...");
         }
     }
+    
+    fn exit(&mut self) {
+        self.is_running = false;
+    }
 }
